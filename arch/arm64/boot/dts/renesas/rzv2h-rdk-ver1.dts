@@ -360,7 +360,7 @@
 &sci5 {
     pinctrl-0 = <&sci5_pins>;
     pinctrl-names = "default";
-    status = "okay";
+    status = "disabled";
 };
 
 &sdhi0 {
